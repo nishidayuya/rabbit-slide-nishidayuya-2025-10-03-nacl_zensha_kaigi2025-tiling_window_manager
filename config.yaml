@@ -1,0 +1,26 @@
+---
+id: 2025-10-03-nacl_zensha_kaigi2025-tiling_window_manager
+base_name: tiling_window_manager
+tags:
+- wm
+- tiling
+presentation_date: '2025-10-03'
+presentation_start_time:
+presentation_end_time:
+version: 2025.10.3.0
+licenses:
+- CC-BY-4.0
+slideshare_id:
+speaker_deck_id:
+vimeo_id:
+youtube_id:
+width: 1368
+height: 768
+source_code_uri:
+author:
+  markup_language: :markdown
+  name: Yuya.Nishida.
+  email:
+  rubygems_user: nishidayuya
+  slideshare_user:
+  speaker_deck_user: nishidayuya
